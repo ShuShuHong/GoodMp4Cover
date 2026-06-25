@@ -14,7 +14,23 @@
 
 ## 🚀 快速开始
 
-### 安装依赖
+### 下载 EXE（推荐）
+
+如果你只是想快速使用，无需安装任何开发环境，直接从 [Releases](https://github.com/yourusername/GoodMp4Cover/releases) 页面下载打包好的 `MP4封面酿造台.exe`，双击即可运行。
+
+### 命令行方式（极简版）
+
+其实给视频加封面很简单，一行 ffmpeg 命令就能搞定：
+
+```bash
+ffmpeg -i 测试视频.mp4 -i 你的封面.jpg -map 0 -map 1 -c copy -c:v:1 mjpeg -disposition:v:1 attached_pic 完美封面视频.mp4
+```
+
+如果你熟悉命令行，这就是最直接高效的方式。本工具只是做了个图形界面，让操作更友好。
+
+### 源码运行
+
+如果你想自己编译或修改代码：
 
 ```bash
 pip install -r requirements.txt
