@@ -1066,11 +1066,13 @@ class FrameExtractorDialog(QDialog):
             self._toggle_play()
 
     def _on_slider_changed(self, value):
+        self.current_time = value / 1000.0
+        self.time_lbl.setText(f"{self._fmt(self.current_time)} / {self._fmt(self.duration)}")
         if not self.slider.isSliderDown():
             self._show_frame_at(value / 1000.0)
 
     def _go_first(self):  self._show_frame_at(0)
-    def _go_last(self):   self._show_frame_at(self.duration)
+    def _go_last(self):   self._show_frame_at(max(0, self.duration - 1/max(self.fps, 1)))
     def _go_middle(self): self._show_frame_at(self.duration / 2)
     def _go_back_5s(self): self._show_frame_at(self.current_time - 5)
     def _go_back_1s(self): self._show_frame_at(self.current_time - 1)
