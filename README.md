@@ -142,10 +142,20 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA
 - 自动移除旧封面
 - 时间戳命名避免重名
 
-## 🤝 贡献
+## ⚠️ 关于 Issue 和 PR
 
-欢迎提交 Issue 和 Pull Request！
+抱歉，这个项目只是我个人的 Vibe Coding 产物，我并没有能力处理你们的 Issue 和 Pull Request。如果你遇到问题，建议自己查资料解决，或者直接使用命令行方式（上面有完整命令）。
 
-## 📧 联系方式
+## 关注我
 
-如有问题或建议，欢迎通过 GitHub Issue 反馈。
+**点赞 收藏 散会**
+
+[快手](https://v.kuaishou.com/5eo8Cv)
+
+[抖音]( https://v.douyin.com/CeiJMCp3o)
+
+[小红书](https://www.xiaohongshu.com/user/profile/60ed03f7000000000100bf52)
+
+[哔哩](https://b23.tv/jITjmL8)
+
+![B站.png](qr/B站.png)![快手.png](qr/快手.png)![抖音.png](qr/抖音.png)![红书.png](qr/红书.png)![视频号.png](qr/视频号.png)
